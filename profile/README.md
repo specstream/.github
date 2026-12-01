@@ -13,7 +13,7 @@ Ask for any dataset in plain words, and SpecStream builds it from the entire liv
 
 | Product | What it does | Price |
 | --- | --- | --- |
-| [Search API](https://specstream.ai/search-api) | `GET /v1/web-search`. The most accurate web search API in the world ([scores and method](https://specstream.ai/benchmarks)). | $5 per 1,000 searches |
+| [Search API](https://specstream.ai/search-api) | `GET /v1/web-search`. The most accurate web search API in the world ([scores and method](https://specstream.ai/benchmarks)). | $5 per 1,000 searches, or $1 per 1,000 on the fast tier at a 938 ms median |
 | [Extract API](https://specstream.ai/extract-api) | `POST /v1/extract`. The main text of up to 20 web pages, PDF, Word or Excel files a call. | $0.80 per 1,000 pages. A page with no text is not charged. |
 | [Deep Search](https://specstream.ai/deep-search) | Ask in plain words. Get every match on the live web, in structured rows. | 5¢, 15¢ or $1 a row |
 
@@ -23,6 +23,19 @@ Ask for any dataset in plain words, and SpecStream builds it from the entire liv
 - Your agent works on your account, inside the spending limits you set.
 
 **#1 across 15 public web search and extraction benchmarks**, on our own index of 6.7 billion web pages hosted in Frankfurt, Germany, in the EU. [Scores and method](https://specstream.ai/benchmarks).
+
+## Switch from another search API by changing one base URL
+
+Every drop-in route runs the fast tier: $1 per 1,000 searches at a 938 ms median, on the same key, limits and history.
+
+| You call today | Base URL on SpecStream | Guide |
+| --- | --- | --- |
+| Google Custom Search JSON API (ends January 1, 2027) | `https://api.specstream.ai` | [/migrate/google-cse](https://specstream.ai/migrate/google-cse) |
+| Tavily | `https://api.specstream.ai/tavily` | [/migrate/tavily](https://specstream.ai/migrate/tavily) |
+| Exa | `https://api.specstream.ai/exa` | [/migrate/exa](https://specstream.ai/migrate/exa) |
+| Firecrawl | `https://api.specstream.ai/firecrawl` | [/migrate/firecrawl](https://specstream.ai/migrate/firecrawl) |
+
+[70+ more drop-in routes](https://specstream.ai/migrate), from SerpApi and Brave to Perplexity and Bright Data.
 
 ## Flagship repos
 
@@ -41,7 +54,7 @@ Each page is a dataset we keep current, with a source URL on every row. The same
 
 | Dataset | Rows today | Open sample |
 | --- | --- | --- |
-| [Companies using a technology](https://specstream.ai/data/companies-using) | 374,916 companies across 265 technologies | |
+| [Companies using a technology](https://specstream.ai/data/companies-using) | 374,916 companies across 265 technologies | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/companies-using-tech-stacks-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/companies-using-tech-stacks-2026) |
 | [Companies adopting AI infrastructure](https://specstream.ai/data/ai-adoption) | 3,232 companies | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/saas-ai-subprocessors-2026) |
 | [Commercial building permits, $250K and up](https://specstream.ai/data/commercial-permits) | 77,107 permits | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-commercial-building-permits-2026) |
 | [Funded startups on SEC Form D](https://specstream.ai/data/funded-startups) | 12,444 startups | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-sec-form-d-startup-funding-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-startup-funding-rounds) |
@@ -50,6 +63,13 @@ Each page is a dataset we keep current, with a source URL on every row. The same
 | [OSHA violations and penalties](https://specstream.ai/data/osha-violations) | 177,584 inspections | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-osha-safety-inspections-penalties-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/osha-workplace-citations-sample) |
 | [SEC investment advisers by AUM](https://specstream.ai/data/ria-by-aum) | 18,156 advisers | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/sec-investment-advisers) · [Kaggle](https://www.kaggle.com/datasets/specstream/sec-investment-advisers-sample) |
 | [E-commerce brands by platform](https://specstream.ai/data/ecommerce-brands) | 898,095 brands | |
+| [Chain store and restaurant locations](https://specstream.ai/data/chain-locations) | 744,273 locations in 5,605 US cities | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-fast-food-chain-locations-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-fast-food-chain-locations-2026) |
+| [Store locations by brand](https://specstream.ai/data/store-locations) | 1,296 brands | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-fast-food-chain-locations-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-fast-food-chain-locations-2026) |
+| [B2B buying intent](https://specstream.ai/data/buying-intent) | 4,598 accounts | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/b2b-buying-intent-signals-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/b2b-buying-intent-signals-2026) |
+| [SaaS companies and their AI stacks](https://specstream.ai/data/saas-companies) | 6,743 companies | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/saas-ai-subprocessors-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/saas-ai-subprocessors-2026) |
+| [Federal contracts expiring soon](https://specstream.ai/data/expiring-contracts) | 178,986 contracts in the next 180 days | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-federal-contracts-awards-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-federal-contracts-awards-2026) |
+| [Product recalls from FDA, CPSC and NHTSA](https://specstream.ai/data/recalls) | 21,905 recalls | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-product-safety-recalls-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-product-safety-recalls-2026) |
+| [FDA drug products and labelers](https://specstream.ai/data/drug-companies) | 137,696 products | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-fda-ndc-drug-products-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-fda-ndc-drug-products-2026) |
 
 Row counts read on December 1, 2026. All datasets: [specstream.ai/data](https://specstream.ai/data) · [Hugging Face](https://huggingface.co/SpecStreamAI) · [Kaggle](https://www.kaggle.com/specstream)
 
@@ -74,6 +94,6 @@ Row counts read on December 1, 2026. All datasets: [specstream.ai/data](https://
 
 Plugins for Claude Code, Cursor, VS Code, OpenCode, OpenClaw, Pi, Kiro and Grok Build, the n8n node and a GitHub Action live in [specstream-tools](https://github.com/specstream/specstream-tools).
 
-New accounts start with $2 of credit, no card. [Website](https://specstream.ai) · [Docs](https://specstream.ai/docs) · [Pricing](https://specstream.ai/pricing) · [support@specstream.ai](mailto:support@specstream.ai)
+New accounts start with $2 of free credit, enough for 2,000 fast searches, and need no card. [Website](https://specstream.ai) · [Docs](https://specstream.ai/docs) · [Pricing](https://specstream.ai/pricing) · [support@specstream.ai](mailto:support@specstream.ai)
 
 [![SPONSORED BY E2B FOR STARTUPS](https://img.shields.io/badge/SPONSORED%20BY-E2B%20FOR%20STARTUPS-ff3001?style=for-the-badge&labelColor=black)](https://e2b.dev/startups)
