@@ -22,6 +22,39 @@ Ask for any dataset in plain words, and SpecStream builds it from the entire liv
 - A saved request reruns hourly to yearly, and each row is labeled changed, unchanged or no longer matching.
 - Your agent works on your account, inside the spending limits you set.
 
+**#1 across 15 public web search and extraction benchmarks**, on our own index of 6.7 billion web pages hosted in Frankfurt, Germany, in the EU. [Scores and method](https://specstream.ai/benchmarks).
+
+## Flagship repos
+
+| Repo | What is in it | Live |
+| --- | --- | --- |
+| [google-custom-search-replacement](https://github.com/Specstreamai/google-custom-search-replacement) | Google closes the Custom Search JSON API on January 1, 2027. Drop-in `/customsearch/v1` wrappers for Python, LangChain, TypeScript, Go and cURL, with a parity benchmark. $1 per 1,000 searches, against $5 per 1,000 at Google. | [Migration tool](https://specstream.ai/tools/google-cse-migrator) |
+| [awesome-web-search-benchmarks](https://github.com/Specstreamai/awesome-web-search-benchmarks) | All 15 public web search, research and extraction benchmarks, with scores, prices and a runner that reproduces a comparison on any search API. | [Scores and method](https://specstream.ai/benchmarks) · [Raw traces](https://huggingface.co/datasets/SpecStreamAI/benchmark-results) |
+| [specstream-agent-starters](https://github.com/Specstreamai/specstream-agent-starters) | Starters for the hosted remote MCP server at `https://api.specstream.ai/mcp`: Claude, Cursor, Windsurf, OpenAI Agents SDK, LangChain, CrewAI and Vercel AI SDK, plus an agent that pays per call in USDC on Base with x402. | [MCP setup](https://specstream.ai/docs/mcp) |
+| [saas-ai-subprocessors-2026](https://github.com/Specstreamai/saas-ai-subprocessors-2026) | The GDPR sub-processor lists of 6,812 SaaS and AI companies. 1,946 name Anthropic and 1,836 name OpenAI. | [Sub-processor checker](https://specstream.ai/tools/subprocessor-checker) · [Dataset](https://huggingface.co/datasets/SpecStreamAI/saas-ai-subprocessors-2026) |
+| [specstream-clay-templates](https://github.com/Specstreamai/specstream-clay-templates) | Copy-paste Clay HTTP API column templates: live web search at $1 per 1,000 searches and page extraction at $0.80 per 1,000 pages. | [Search API](https://specstream.ai/search-api) · [Extract API](https://specstream.ai/extract-api) |
+| [wiki-binary-int8-bench](https://github.com/Specstreamai/wiki-binary-int8-bench) | 47 million Wikipedia vectors searched in 6 GB of RAM: binary Hamming on AVX-512 VPOPCNTDQ, then an int8 rescore from NVMe. Standalone C and Python. | [Paper](https://specstream.ai/blog/millisecond-semantic-retrieval-47m-wikipedia-6gb-ram) |
+
+## Live datasets
+
+Each page is a dataset we keep current, with a source URL on every row. The same request runs on a schedule as a monitor, hourly to yearly.
+
+| Dataset | Rows today | Open sample |
+| --- | --- | --- |
+| [Companies using a technology](https://specstream.ai/data/companies-using) | 374,916 companies across 265 technologies | |
+| [Companies adopting AI infrastructure](https://specstream.ai/data/ai-adoption) | 3,232 companies | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/saas-ai-subprocessors-2026) |
+| [Commercial building permits, $250K and up](https://specstream.ai/data/commercial-permits) | 77,107 permits | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-commercial-building-permits-2026) |
+| [Funded startups on SEC Form D](https://specstream.ai/data/funded-startups) | 12,444 startups | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-sec-form-d-startup-funding-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-startup-funding-rounds) |
+| [Enterprise e-commerce stores](https://specstream.ai/data/enterprise-stores) | 166,928 stores | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/enterprise-ecommerce-stores-tech-2026) |
+| [H-1B sponsors and PERM employers](https://specstream.ai/data/h1b-sponsors) | 182,280 employers | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-h1b-perm-visa-sponsors-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-h1b-perm-employers-sample) |
+| [OSHA violations and penalties](https://specstream.ai/data/osha-violations) | 177,584 inspections | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-osha-safety-inspections-penalties-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/osha-workplace-citations-sample) |
+| [SEC investment advisers by AUM](https://specstream.ai/data/ria-by-aum) | 18,156 advisers | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/sec-investment-advisers) · [Kaggle](https://www.kaggle.com/datasets/specstream/sec-investment-advisers-sample) |
+| [E-commerce brands by platform](https://specstream.ai/data/ecommerce-brands) | 898,095 brands | |
+
+Row counts read on December 1, 2026. All datasets: [specstream.ai/data](https://specstream.ai/data) · [Hugging Face](https://huggingface.co/SpecStreamAI) · [Kaggle](https://www.kaggle.com/specstream)
+
+## Connect
+
 **Connect an agent:** `https://api.specstream.ai/mcp` (Streamable HTTP, also in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=ai.specstream) as `ai.specstream/specstream`). Setup for each client: [specstream.ai/docs/mcp](https://specstream.ai/docs/mcp).
 
 **Pay per call, no account:** one search or one page read can be paid in USDC with [x402](https://docs.x402.org). Terms and an example of each call: `https://api.specstream.ai/.well-known/x402`. Both routes are verified with settled payments on PayAPI Market: [Search API](https://payapi.market/api/specstream-search-api) · [Extract API](https://payapi.market/api/specstream-extract-api).
@@ -41,6 +74,6 @@ Ask for any dataset in plain words, and SpecStream builds it from the entire liv
 
 Plugins for Claude Code, Cursor, VS Code, OpenCode, OpenClaw, Pi, Kiro and Grok Build, the n8n node and a GitHub Action live in [specstream-tools](https://github.com/specstream/specstream-tools).
 
-New accounts start with $10 of work free for 30 days, no card. [Website](https://specstream.ai) · [Docs](https://specstream.ai/docs) · [Pricing](https://specstream.ai/pricing) · [support@specstream.ai](mailto:support@specstream.ai)
+New accounts start with $2 of credit, no card. [Website](https://specstream.ai) · [Docs](https://specstream.ai/docs) · [Pricing](https://specstream.ai/pricing) · [support@specstream.ai](mailto:support@specstream.ai)
 
 [![SPONSORED BY E2B FOR STARTUPS](https://img.shields.io/badge/SPONSORED%20BY-E2B%20FOR%20STARTUPS-ff3001?style=for-the-badge&labelColor=black)](https://e2b.dev/startups)
