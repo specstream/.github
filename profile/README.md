@@ -17,10 +17,10 @@ Ask for any dataset in plain words, and SpecStream builds it from the entire liv
 | [Extract API](https://specstream.ai/extract-api) | `POST /v1/extract`. The main text of up to 20 web pages, PDF, Word or Excel files a call. | $0.80 per 1,000 pages. A page with no text is not charged. |
 | [Deep Search](https://specstream.ai/deep-search) | Ask in plain words. Get every match on the live web, in structured rows. | 5¢, 15¢ or $1 a row |
 
-- Source URL and read time on every value.
-- The most a run can cost is shown and approved before it runs. Only delivered rows are billed, and a run that finds nothing costs nothing.
-- A saved request reruns hourly to yearly, and each row is labeled changed, unchanged or no longer matching.
-- Your agent works on your account, inside the spending limits you set.
+* Source URL and read time on every value.
+* The most a run can cost is shown and approved before it runs. Only delivered rows are billed, and a run that finds nothing costs nothing.
+* A saved request reruns hourly to yearly, and each row is labeled changed, unchanged or no longer matching.
+* Your agent works on your account, inside the spending limits you set.
 
 **#1 across 15 public web search and extraction benchmarks**, on our own index of 6.7 billion web pages hosted in Frankfurt, Germany, in the EU. [Scores and method](https://specstream.ai/benchmarks).
 
@@ -62,6 +62,16 @@ Every drop-in route runs the fast tier: $1 per 1,000 searches at a 938 ms median
 | [govcon-sam-usaspending-recompete-kit](https://github.com/specstream/govcon-sam-usaspending-recompete-kit) | Federal contracts expiring by 2028 with their incumbents, open SAM.gov solicitations and awards by NAICS code. |
 | [sanctions-ofac-eu-uk-kyb-checker](https://github.com/specstream/sanctions-ofac-eu-uk-kyb-checker) | Name screening against OFAC, EU and UK sanctioned entities and vessels, and a vendor's subprocessors from its trust center. |
 | [commercial-permits-osha-cre-kit](https://github.com/specstream/commercial-permits-osha-cre-kit) | Commercial building permits of $250K and up, OSHA citations and WARN notices, with weekly triggers for one state. |
+| [openai-agents-sdk-specstream](https://github.com/specstream/openai-agents-sdk-specstream) | OpenAI Agents SDK agent with `function_tool` web search and page reading, and the same agent on our MCP server through `HostedMCPTool`. |
+| [claude-agent-sdk-specstream](https://github.com/specstream/claude-agent-sdk-specstream) | Claude three ways: client tools on the anthropic tool runner, the Messages API MCP connector and a Claude Agent SDK agent. |
+| [google-adk-gemini-specstream](https://github.com/specstream/google-adk-gemini-specstream) | A Google ADK `root_agent` for `adk run` and `adk web`, and Gemini automatic function calling on the same two Python functions. |
+| [llamaindex-specstream-search](https://github.com/specstream/llamaindex-specstream-search) | A LlamaIndex retriever over the live web, a reader that turns pages and PDFs into Markdown Documents, and `FunctionAgent` tools. |
+| [smolagents-huggingface-specstream](https://github.com/specstream/smolagents-huggingface-specstream) | Hugging Face smolagents `Tool` classes for live web search and page reading, in a `CodeAgent` on Inference Providers. |
+| [h1b-visa-wages-dol-python](https://github.com/specstream/h1b-visa-wages-dol-python) | 182,280 US H-1B and PERM sponsors from DOL filings: certified cases, median offered wage and hiring by role, state and city. |
+| [uk-companies-france-sirene-python](https://github.com/specstream/uk-companies-france-sirene-python) | UK Companies House, France SIRENE and BODACC notices, and the global LEI register as ready lists by industry, place and date. |
+| [eu-uk-public-tenders-ted-python](https://github.com/specstream/eu-uk-public-tenders-ted-python) | 28,513 open EU and UK public tenders with buyer, value, deadline and CPV code, and a weekly feed of new tenders. |
+| [ecommerce-tech-stack-subprocessors-python](https://github.com/specstream/ecommerce-tech-stack-subprocessors-python) | 155,704 enterprise stores by catalog size, tech stacks of the most linked websites and the subprocessor pages of 6,743 SaaS and AI companies. |
+| [sec-13f-ria-private-funds-python](https://github.com/specstream/sec-13f-ria-private-funds-python) | SEC Form ADV advisers ranked by AUM, 126,391 private funds and 8,717 Form 13F managers, each row with its SEC identifier. |
 
 ## Live datasets
 
