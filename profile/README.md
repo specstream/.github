@@ -22,7 +22,7 @@ Ask for any dataset in plain words, and SpecStream builds it from the entire liv
 * A saved request reruns hourly to yearly, and each row is labeled changed, unchanged or no longer matching.
 * Your agent works on your account, inside the spending limits you set.
 
-**#1 across 15 public web search and extraction benchmarks**, on our own index of 6.7 billion web pages hosted in Frankfurt, Germany, in the EU. [Scores and method](https://specstream.ai/benchmarks).
+**First on WideSearch and 99 on SimpleQA Verified**, the most accurate web search API in the world, on our own index of 6.7 billion web pages hosted in Frankfurt, Germany, in the EU. [Scores and method](https://specstream.ai/benchmarks).
 
 ## Switch from another search API by changing one base URL
 
@@ -35,7 +35,7 @@ Every drop-in route runs the fast tier: $1 per 1,000 searches at a 937 ms median
 | Exa | `https://api.specstream.ai/exa` | [/migrate/exa](https://specstream.ai/migrate/exa) |
 | Firecrawl | `https://api.specstream.ai/firecrawl` | [/migrate/firecrawl](https://specstream.ai/migrate/firecrawl) |
 
-[70+ more drop-in routes](https://specstream.ai/migrate), from SerpApi and Brave to Perplexity and Bright Data.
+[Every drop-in route](https://specstream.ai/migrate): 70 APIs on 78 routes, from SerpApi and Brave to Perplexity and Bright Data.
 
 ## Flagship repos
 
@@ -72,6 +72,16 @@ Every drop-in route runs the fast tier: $1 per 1,000 searches at a 937 ms median
 | [eu-uk-public-tenders-ted-python](https://github.com/specstream/eu-uk-public-tenders-ted-python) | 28,513 open EU and UK public tenders with buyer, value, deadline and CPV code, and a weekly feed of new tenders. |
 | [ecommerce-tech-stack-subprocessors-python](https://github.com/specstream/ecommerce-tech-stack-subprocessors-python) | 155,704 enterprise stores by catalog size, tech stacks of the most linked websites and the subprocessor pages of 6,743 SaaS and AI companies. |
 | [sec-13f-ria-private-funds-python](https://github.com/specstream/sec-13f-ria-private-funds-python) | SEC Form ADV advisers ranked by AUM, 126,391 private funds and 8,717 Form 13F managers, each row with its SEC identifier. |
+| [go-specstream-search](https://github.com/specstream/go-specstream-search) | Go on `net/http`: live web search, page text as Markdown, and Google Custom Search, Bing v7, Tavily and Exa requests answered in their own JSON. |
+| [rust-specstream-search](https://github.com/specstream/rust-specstream-search) | A Rust crate and CLI on `ureq`: live web search, Markdown extraction and the Google Custom Search, Bing v7, Tavily and Exa drop-ins. |
+| [ruby-specstream-search](https://github.com/specstream/ruby-specstream-search) | One Ruby file on `net/http`: live web search, Markdown extraction, Google Custom Search, Bing v7, Tavily and Exa, and ready data lists. |
+| [php-specstream-search](https://github.com/specstream/php-specstream-search) | PHP `curl` for the Google Custom Search shutdown on January 1, 2027: the same `/customsearch/v1` request, plus SerpApi and Bing v7. |
+| [dspy-specstream-retriever](https://github.com/specstream/dspy-specstream-retriever) | A `dspy.Retrieve` over the live web for RAG modules you compile, and `dspy.ReAct` tools for search, page reading and ready lists. |
+| [mastra-specstream-tools](https://github.com/specstream/mastra-specstream-tools) | Mastra `createTool` tools with zod schemas: live web search, page text as Markdown, ready list search and samples. |
+| [haystack-specstream-component](https://github.com/specstream/haystack-specstream-component) | Haystack 2.x and 3.x components for live web search and page reading into Documents, a RAG pipeline and an Agent. |
+| [agno-specstream-tools](https://github.com/specstream/agno-specstream-tools) | An Agno toolkit for live web search, page reading as Markdown and ready data lists, for any Agno model or team. |
+| [fmcsa-trucking-warn-layoffs-python](https://github.com/specstream/fmcsa-trucking-warn-layoffs-python) | The FMCSA register of 2,226,052 active carriers as lists by state, cargo and fleet size, with inspections and crashes, and 52,709 WARN layoff notices. |
+| [cms-healthcare-epa-cfpb-python](https://github.com/specstream/cms-healthcare-epa-cfpb-python) | 5,435 CMS hospitals, 14,686 nursing homes with fines, 58,155 EPA enforcement facilities and 5,422 companies with CFPB complaints. |
 
 ## Live datasets
 
