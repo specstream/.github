@@ -48,6 +48,21 @@ Every drop-in route runs the fast tier: $1 per 1,000 searches at a 938 ms median
 | [specstream-clay-templates](https://github.com/Specstreamai/specstream-clay-templates) | Copy-paste Clay HTTP API column templates: live web search at $1 per 1,000 searches and page extraction at $0.80 per 1,000 pages. | [Search API](https://specstream.ai/search-api) · [Extract API](https://specstream.ai/extract-api) |
 | [wiki-binary-int8-bench](https://github.com/Specstreamai/wiki-binary-int8-bench) | 47 million Wikipedia vectors searched in 6 GB of RAM: binary Hamming on AVX-512 VPOPCNTDQ, then an int8 rescore from NVMe. Standalone C and Python. | [Paper](https://specstream.ai/blog/millisecond-semantic-retrieval-47m-wikipedia-6gb-ram) |
 
+## Starters and data kits
+
+| Repo | What is in it |
+| --- | --- |
+| [google-custom-search-api-migration](https://github.com/specstream/google-custom-search-api-migration) | Google's Custom Search JSON API ends January 1, 2027. The same request and JSON at `api.specstream.ai` in Python, Node.js, Go and cURL, and a scanner that finds every call in your code. |
+| [serpapi-serper-brave-dropin](https://github.com/specstream/serpapi-serper-brave-dropin) | SerpApi, Serper, Brave Search API and DataForSEO code kept as is: change the base address, read the same JSON, pay $1 per 1,000 searches. |
+| [vercel-ai-sdk-specstream](https://github.com/specstream/vercel-ai-sdk-specstream) | A Next.js chat on the Vercel AI SDK with `tool()` calls for live web search, page text as Markdown and Deep Search tables. |
+| [n8n-make-zapier-specstream-workflows](https://github.com/specstream/n8n-make-zapier-specstream-workflows) | Import-ready n8n workflows, Make blueprints and Zapier code steps: search digests, URLs to Markdown, weekly feeds of new rows. |
+| [deep-research-agent-specstream](https://github.com/specstream/deep-research-agent-specstream) | A research agent in two Python files: cited briefs, cited reports and Deep Search tables checked against their pages. |
+| [sec-form-d-edgar-python](https://github.com/specstream/sec-form-d-edgar-python) | SEC Form D raises, Form C crowdfunding, Form ADV advisers and 13F holdings in Python, each row with its EDGAR filing. |
+| [fda-510k-warning-letters-tracker](https://github.com/specstream/fda-510k-warning-letters-tracker) | FDA 510(k) and PMA clearances, FDA warning letters and industry clinical trials, with a weekly competitor watch. |
+| [govcon-sam-usaspending-recompete-kit](https://github.com/specstream/govcon-sam-usaspending-recompete-kit) | Federal contracts expiring by 2028 with their incumbents, open SAM.gov solicitations and awards by NAICS code. |
+| [sanctions-ofac-eu-uk-kyb-checker](https://github.com/specstream/sanctions-ofac-eu-uk-kyb-checker) | Name screening against OFAC, EU and UK sanctioned entities and vessels, and a vendor's subprocessors from its trust center. |
+| [commercial-permits-osha-cre-kit](https://github.com/specstream/commercial-permits-osha-cre-kit) | Commercial building permits of $250K and up, OSHA citations and WARN notices, with weekly triggers for one state. |
+
 ## Live datasets
 
 Each page is a dataset we keep current, with a source URL on every row. The same request runs on a schedule as a monitor, hourly to yearly.
