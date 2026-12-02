@@ -124,7 +124,7 @@ Every drop-in route runs the fast tier: $1 per 1,000 searches at a 937 ms median
 | [slack-bot-specstream-research](https://github.com/specstream/slack-bot-specstream-research) | A Bolt for Python Slack bot: `/specstream` answers from the live web with sources, reads any page and opens datasets in escaped Block Kit. |
 | [discord-bot-specstream-search](https://github.com/specstream/discord-bot-specstream-search) | A discord.py bot with `/search`, `/read` and `/dataset`, deferred within Discord's 3 seconds and posted with mentions off. |
 | [webhook-receivers-specstream-monitors](https://github.com/specstream/webhook-receivers-specstream-monitors) | Python and Node receivers: signed webhooks checked and deduplicated, and the 8 weekly monitor feeds, carriers included, filed as CSV. |
-| [us-retail-store-locations-python](https://github.com/specstream/us-retail-store-locations-python) | 4,989,280 store locations in 16,670 lists by brand, category, city and state, and 933,009 chain locations by city, each with its store page. |
+| [us-retail-store-locations-python](https://github.com/specstream/us-retail-store-locations-python) | 1,065,546 store locations of 1,451 brands in 16,670 lists by brand, category, city and state, and 744,273 chain locations in 5,605 cities, each with its store page. |
 | [us-federal-grants-osha-epa-python](https://github.com/specstream/us-federal-grants-osha-epa-python) | 1,097 open federal grants from Grants.gov, 177,584 OSHA inspections with citations and 58,260 facilities with EPA enforcement, as Python recipes. |
 
 ## Live datasets
