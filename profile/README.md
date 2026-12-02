@@ -82,6 +82,16 @@ Every drop-in route runs the fast tier: $1 per 1,000 searches at a 937 ms median
 | [agno-specstream-tools](https://github.com/specstream/agno-specstream-tools) | An Agno toolkit for live web search, page reading as Markdown and ready data lists, for any Agno model or team. |
 | [fmcsa-trucking-warn-layoffs-python](https://github.com/specstream/fmcsa-trucking-warn-layoffs-python) | The FMCSA register of 2,226,052 active carriers as lists by state, cargo and fleet size, with inspections and crashes, and 52,709 WARN layoff notices. |
 | [cms-healthcare-epa-cfpb-python](https://github.com/specstream/cms-healthcare-epa-cfpb-python) | 5,435 CMS hospitals, 14,686 nursing homes with fines, 58,155 EPA enforcement facilities and 5,422 companies with CFPB complaints. |
+| [java-spring-specstream-search](https://github.com/specstream/java-spring-specstream-search) | Java 21 on `java.net.http` with no dependency, ready as a Spring Boot bean: live web search, Markdown extraction and the Google Custom Search, Bing v7, Tavily and Exa drop-ins. |
+| [csharp-dotnet-specstream-search](https://github.com/specstream/csharp-dotnet-specstream-search) | .NET 8 `HttpClient` client and a Semantic Kernel plugin: live web search and page reading, with Bing Web Search v7 and Google Custom Search answered in their own shapes. |
+| [swift-specstream-search](https://github.com/specstream/swift-specstream-search) | A Swift Package on `URLSession` async/await for iOS, macOS and visionOS AI apps: live search, Markdown extraction and the four drop-ins. |
+| [elixir-specstream-search](https://github.com/specstream/elixir-specstream-search) | Elixir on `:httpc` and built-in `JSON` for Phoenix and LiveView: live web search, Markdown extraction and the four drop-ins. |
+| [cloudflare-workers-specstream](https://github.com/specstream/cloudflare-workers-specstream) | A Cloudflare Worker that serves live search, Markdown extraction and the Google Custom Search, Bing v7, Tavily and Exa routes at the edge, with edge caching on your own domain. |
+| [supabase-edge-functions-specstream](https://github.com/specstream/supabase-edge-functions-specstream) | Supabase Edge Functions in Deno: RAG web grounding with cited context, and clean Markdown from any page for `pgvector`. |
+| [duckdb-polars-specstream-datasets](https://github.com/specstream/duckdb-polars-specstream-datasets) | DuckDB SQL on Polars frames over the whole catalog of ready lists and their free samples, and rows to Parquet with a key. |
+| [airflow-dbt-specstream-pipelines](https://github.com/specstream/airflow-dbt-specstream-pipelines) | An Airflow 2 and 3 DAG that loads ready lists into Postgres every day, paying only for new rows, and dbt models for Postgres, BigQuery and Snowflake. |
+| [aws-bedrock-strands-specstream](https://github.com/specstream/aws-bedrock-strands-specstream) | Strands Agents tools for Amazon Bedrock: live web search, page reading as Markdown and ready data lists. |
+| [nonprofits-funders-grants-research-python](https://github.com/specstream/nonprofits-funders-grants-research-python) | US nonprofits from the IRS master file, 129,222 private foundations and their grants, open federal grants and 176,803 NIH and NSF research awards, as Python recipes. |
 
 ## Live datasets
 
