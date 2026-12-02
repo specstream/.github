@@ -50,6 +50,8 @@ Every drop-in route runs the fast tier: $1 per 1,000 searches at a 937 ms median
 
 ## Starters and data kits
 
+100 public repos: [github.com/specstream](https://github.com/orgs/specstream/repositories).
+
 | Repo | What is in it |
 | --- | --- |
 | [google-custom-search-api-migration](https://github.com/specstream/google-custom-search-api-migration) | Google's Custom Search JSON API ends January 1, 2027. The same request and JSON at `api.specstream.ai` in Python, Node.js, Go and cURL, and a scanner that finds every call in your code. |
@@ -112,6 +114,18 @@ Every drop-in route runs the fast tier: $1 per 1,000 searches at a 937 ms median
 | [sqlite-vec-rag-specstream-starter](https://github.com/specstream/sqlite-vec-rag-specstream-starter) | A live web RAG index in one SQLite file: FTS5 with BM25, sqlite-vec vectors fused by rank, and a refresh that reads old pages again. |
 | [us-business-licenses-permits-python](https://github.com/specstream/us-business-licenses-permits-python) | 235,111 new business licenses, 49,107 commercial permits of $250K and up and 160,570 building permits, with sub-lists by city, type and value. |
 | [us-healthcare-npi-medtech-python](https://github.com/specstream/us-healthcare-npi-medtech-python) | New NPIs by state and specialty, 5,435 CMS hospitals, 12,409 home health agencies and 11,085 FDA 510(k) and PMA decisions. |
+| [brave-search-api-migration-specstream](https://github.com/specstream/brave-search-api-migration-specstream) | The Brave Search API moved in one line: the same `/res/v1/web/search` path, parameters, `X-Subscription-Token` header and reply, in Python, Node and cURL. |
+| [serper-api-migration-specstream](https://github.com/specstream/serper-api-migration-specstream) | Serper moved in one line: `https://api.specstream.ai/serper` answers `/search`, `/news` and `/images` with the same body, header and `organic` results. |
+| [linkup-api-migration-specstream](https://github.com/specstream/linkup-api-migration-specstream) | Linkup moved with the official `linkup-sdk` for Python and JavaScript: set `base_url`, keep `depth`, `outputType` and structured answers. |
+| [yandex-search-api-migration-specstream](https://github.com/specstream/yandex-search-api-migration-specstream) | The Yandex Search API v2 moved in one line: the same body, `Api-Key` header and base64 XML reply, with no Yandex Cloud folder or IAM token. |
+| [dataforseo-serp-migration-specstream](https://github.com/specstream/dataforseo-serp-migration-specstream) | The DataForSEO SERP API moved with the official `dataforseo-client`: set `host`, keep the task array, Basic auth and `status_code` handling. |
+| [nextjs-app-router-specstream-search](https://github.com/specstream/nextjs-app-router-specstream-search) | A Next.js 16 App Router starter: cited web search and any page as Markdown from server actions, with the key kept on the server by `server-only`. |
+| [fastapi-specstream-agent-backend](https://github.com/specstream/fastapi-specstream-agent-backend) | An async FastAPI backend for agents: web search, extraction and ready datasets behind typed routes and your own token, with offline tests. |
+| [slack-bot-specstream-research](https://github.com/specstream/slack-bot-specstream-research) | A Bolt for Python Slack bot: `/specstream` answers from the live web with sources, reads any page and opens datasets in escaped Block Kit. |
+| [discord-bot-specstream-search](https://github.com/specstream/discord-bot-specstream-search) | A discord.py bot with `/search`, `/read` and `/dataset`, deferred within Discord's 3 seconds and posted with mentions off. |
+| [webhook-receivers-specstream-monitors](https://github.com/specstream/webhook-receivers-specstream-monitors) | Python and Node receivers: signed webhooks checked and deduplicated, and the 8 weekly monitor feeds, carriers included, filed as CSV. |
+| [us-retail-store-locations-python](https://github.com/specstream/us-retail-store-locations-python) | 4,989,280 store locations in 16,670 lists by brand, category, city and state, and 933,009 chain locations by city, each with its store page. |
+| [us-federal-grants-osha-epa-python](https://github.com/specstream/us-federal-grants-osha-epa-python) | 1,097 open federal grants from Grants.gov, 177,584 OSHA inspections with citations and 58,260 facilities with EPA enforcement, as Python recipes. |
 
 ## Live datasets
 
@@ -129,14 +143,14 @@ Each page is a dataset we keep current, with a source URL on every row. The same
 | [SEC investment advisers by AUM](https://specstream.ai/data/ria-by-aum) | 18,156 advisers | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/sec-investment-advisers) · [Kaggle](https://www.kaggle.com/datasets/specstream/sec-investment-advisers-sample) |
 | [E-commerce brands by platform](https://specstream.ai/data/ecommerce-brands) | 898,095 brands | |
 | [Chain store and restaurant locations](https://specstream.ai/data/chain-locations) | 744,273 locations in 5,605 US cities | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-fast-food-chain-locations-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-fast-food-chain-locations-2026) |
-| [Store locations by brand](https://specstream.ai/data/store-locations) | 1,296 brands | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-fast-food-chain-locations-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-fast-food-chain-locations-2026) |
+| [Store locations by brand](https://specstream.ai/data/store-locations) | 1,065,546 locations of 1,451 brands | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-fast-food-chain-locations-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-fast-food-chain-locations-2026) |
 | [B2B buying intent](https://specstream.ai/data/buying-intent) | 4,598 accounts | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/b2b-buying-intent-signals-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/b2b-buying-intent-signals-2026) |
 | [SaaS companies and their AI stacks](https://specstream.ai/data/saas-companies) | 6,743 companies | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/saas-ai-subprocessors-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/saas-ai-subprocessors-2026) |
 | [Federal contracts expiring soon](https://specstream.ai/data/expiring-contracts) | 178,986 contracts in the next 180 days | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-federal-contracts-awards-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-federal-contracts-awards-2026) |
 | [Product recalls from FDA, CPSC and NHTSA](https://specstream.ai/data/recalls) | 21,905 recalls | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-product-safety-recalls-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-product-safety-recalls-2026) |
 | [FDA drug products and labelers](https://specstream.ai/data/drug-companies) | 137,696 products | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/us-fda-ndc-drug-products-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/us-fda-ndc-drug-products-2026) |
 
-Row counts read on December 1, 2026. All datasets: [specstream.ai/data](https://specstream.ai/data) · [Hugging Face](https://huggingface.co/SpecStreamAI) · [Kaggle](https://www.kaggle.com/specstream)
+Row counts read on December 1 and 2, 2026. All datasets: [specstream.ai/data](https://specstream.ai/data) · [Hugging Face](https://huggingface.co/SpecStreamAI) · [Kaggle](https://www.kaggle.com/specstream)
 
 ## Connect
 
