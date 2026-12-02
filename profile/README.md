@@ -50,7 +50,7 @@ Every drop-in route runs the fast tier: $1 per 1,000 searches at a 937 ms median
 
 ## Starters and data kits
 
-100 public repos: [github.com/specstream](https://github.com/orgs/specstream/repositories).
+112 public repos: [github.com/specstream](https://github.com/orgs/specstream/repositories).
 
 | Repo | What is in it |
 | --- | --- |
@@ -126,6 +126,18 @@ Every drop-in route runs the fast tier: $1 per 1,000 searches at a 937 ms median
 | [webhook-receivers-specstream-monitors](https://github.com/specstream/webhook-receivers-specstream-monitors) | Python and Node receivers: signed webhooks checked and deduplicated, and the 8 weekly monitor feeds, carriers included, filed as CSV. |
 | [us-retail-store-locations-python](https://github.com/specstream/us-retail-store-locations-python) | 1,065,546 store locations of 1,451 brands in 16,670 lists by brand, category, city and state, and 744,273 chain locations in 5,605 cities, each with its store page. |
 | [us-federal-grants-osha-epa-python](https://github.com/specstream/us-federal-grants-osha-epa-python) | 1,097 open federal grants from Grants.gov, 177,584 OSHA inspections with citations and 58,260 facilities with EPA enforcement, as Python recipes. |
+| [snowflake-external-access-specstream](https://github.com/specstream/snowflake-external-access-specstream) | Snowflake SQL functions through an External Access Integration: `specstream_search` as a table, cited answers and page reads from any worksheet, the key kept in a Snowflake secret. |
+| [bigquery-remote-function-specstream](https://github.com/specstream/bigquery-remote-function-specstream) | A BigQuery remote function on Cloud Run: `web_search`, `web_answer` and `read_page` in SQL, each repeated value sent once per batch. |
+| [duckdb-specstream-live-tables](https://github.com/specstream/duckdb-specstream-live-tables) | DuckDB table macros: `SELECT * FROM web_search(...)` and `read_page(...)`, plus the free catalog of 326,361 ready lists as tables. |
+| [databricks-specstream-enrichment](https://github.com/specstream/databricks-specstream-enrichment) | PySpark enrichment through `mapInPandas` for Databricks shared and serverless compute, paced per partition, with a source URL on every value. |
+| [airflow-specstream-monitor-dag](https://github.com/specstream/airflow-specstream-monitor-dag) | A weekly Airflow DAG for the 8 monitors: tiers, new list rows within a spending cap and watched searches into Postgres and S3, run on Airflow 2.10 and 3.4. |
+| [dbt-specstream-enrichment-seed](https://github.com/specstream/dbt-specstream-enrichment-seed) | dbt seeds and typed models for expiring federal contracts, SEC Form D, FDA 510(k), EU tenders and new FMCSA carriers, with a recompete mart. |
+| [temporal-workflow-specstream-agent](https://github.com/specstream/temporal-workflow-specstream-agent) | A durable research workflow on Temporal in Python and TypeScript: parallel searches and page reads, retried without paying twice. |
+| [modal-serverless-specstream-research](https://github.com/specstream/modal-serverless-specstream-research) | Hundreds of questions researched at once on Modal: searches and page reads fanned out across containers, every answer with its sources. |
+| [cloudflare-workers-specstream-edge](https://github.com/specstream/cloudflare-workers-specstream-edge) | An edge endpoint for browser apps: search, answers and page reads with the key as a Worker secret, a CORS allowlist and a rate per visitor. |
+| [vercel-ai-sdk-specstream-tools](https://github.com/specstream/vercel-ai-sdk-specstream-tools) | `webSearch`, `extractUrl` and `catalogLookup` tools for AI SDK 7, server side only, tested on the SDK's mock model. |
+| [fmcsa-new-trucking-carriers-python](https://github.com/specstream/fmcsa-new-trucking-carriers-python) | The trucking companies FMCSA newly registers, about 2,500 a week, by state with contact and fleet: free samples, budgeted rows and a weekly recipe. |
+| [perplexity-search-migration-specstream](https://github.com/specstream/perplexity-search-migration-specstream) | The Perplexity Search API moved in one line with the official Python and Node SDKs: set `base_url`, keep the request and reply. |
 
 ## Live datasets
 
