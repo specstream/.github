@@ -14,7 +14,7 @@ Ask for any dataset in plain words, and SpecStream builds it from the entire liv
 | Product | What it does | Price |
 | --- | --- | --- |
 | [Search API](https://specstream.ai/search-api) | `GET /v1/web-search`. The most accurate web search API in the world ([scores and method](https://specstream.ai/benchmarks)). | $5 per 1,000 searches, or $1 per 1,000 on the fast tier at a 937 ms median |
-| [Extract API](https://specstream.ai/extract-api) | `POST /v1/extract`. The main text of up to 20 web pages, PDF, Word or Excel files a call. | $0.80 per 1,000 pages. A page with no text is not charged. |
+| [Extract API](https://specstream.ai/extract-api) | `POST /v1/extract`. The main text of up to 20 web pages, PDF, Word or Excel files a call. | $0.80 per 1,000 pages. |
 | [Deep Search](https://specstream.ai/deep-search) | Ask in plain words. Get every match on the live web, in structured rows. | 5¢, 15¢ or $1 a row |
 
 * Source URL and read time on every value.
@@ -42,7 +42,7 @@ Every drop-in route runs the fast tier: $1 per 1,000 searches at a 937 ms median
 | Repo | What is in it | Live |
 | --- | --- | --- |
 | [google-custom-search-replacement](https://github.com/Specstreamai/google-custom-search-replacement) | Google closes the Custom Search JSON API on January 1, 2027. Drop-in `/customsearch/v1` wrappers for Python, LangChain, TypeScript, Go and cURL, with a parity benchmark. $1 per 1,000 searches, against $5 per 1,000 at Google. | [Migration tool](https://specstream.ai/tools/google-cse-migrator) |
-| [awesome-web-search-benchmarks](https://github.com/Specstreamai/awesome-web-search-benchmarks) | All 15 public web search, research and extraction benchmarks, with scores, prices and a runner that reproduces a comparison on any search API. | [Scores and method](https://specstream.ai/benchmarks) · [Raw traces](https://huggingface.co/datasets/SpecStreamAI/benchmark-results) |
+| [awesome-web-search-benchmarks](https://github.com/Specstreamai/awesome-web-search-benchmarks) | Public web search, research and extraction benchmarks, with scores, prices and a runner that reproduces a comparison on any search API. | [Scores and method](https://specstream.ai/benchmarks) · [Raw traces](https://huggingface.co/datasets/SpecStreamAI/benchmark-results) |
 | [specstream-agent-starters](https://github.com/Specstreamai/specstream-agent-starters) | Starters for the hosted remote MCP server at `https://api.specstream.ai/mcp`: Claude, Cursor, Windsurf, OpenAI Agents SDK, LangChain, CrewAI and Vercel AI SDK, plus an agent that pays per call in USDC on Base with x402. | [MCP setup](https://specstream.ai/docs/mcp) |
 | [saas-ai-subprocessors-2026](https://github.com/Specstreamai/saas-ai-subprocessors-2026) | The GDPR sub-processor lists of 6,812 SaaS and AI companies. 1,946 name Anthropic and 1,836 name OpenAI. | [Sub-processor checker](https://specstream.ai/tools/subprocessor-checker) · [Dataset](https://huggingface.co/datasets/SpecStreamAI/saas-ai-subprocessors-2026) |
 | [specstream-clay-templates](https://github.com/Specstreamai/specstream-clay-templates) | Copy-paste Clay HTTP API column templates: live web search at $1 per 1,000 searches and page extraction at $0.80 per 1,000 pages. | [Search API](https://specstream.ai/search-api) · [Extract API](https://specstream.ai/extract-api) |
@@ -92,6 +92,16 @@ Every drop-in route runs the fast tier: $1 per 1,000 searches at a 937 ms median
 | [airflow-dbt-specstream-pipelines](https://github.com/specstream/airflow-dbt-specstream-pipelines) | An Airflow 2 and 3 DAG that loads ready lists into Postgres every day, paying only for new rows, and dbt models for Postgres, BigQuery and Snowflake. |
 | [aws-bedrock-strands-specstream](https://github.com/specstream/aws-bedrock-strands-specstream) | Strands Agents tools for Amazon Bedrock: live web search, page reading as Markdown and ready data lists. |
 | [nonprofits-funders-grants-research-python](https://github.com/specstream/nonprofits-funders-grants-research-python) | US nonprofits from the IRS master file, 129,222 private foundations and their grants, open federal grants and 176,803 NIH and NSF research awards, as Python recipes. |
+| [google-sheets-apps-script-specstream](https://github.com/specstream/google-sheets-apps-script-specstream) | One `Code.gs` for Google Sheets: `=SPECSTREAM_SEARCH()`, `=SPECSTREAM_ANSWER()`, `=SPECSTREAM_EXTRACT()` and public data list formulas, with a 6 hour cache so recalculation never searches twice. |
+| [excel-power-query-specstream](https://github.com/specstream/excel-power-query-specstream) | Power Query (M) for Excel and Power BI and Office Scripts: live search, page text and ready list rows on a scheduled refresh that pays only for new rows. |
+| [open-webui-specstream-search](https://github.com/specstream/open-webui-specstream-search) | Open WebUI web search and page loader in two settings, a SearXNG query URL, and a Tool for search, page reading and data lists with sources under each reply. |
+| [flowise-langflow-specstream-tools](https://github.com/specstream/flowise-langflow-specstream-tools) | Flowise custom tools and Langflow components for live search, page to Markdown and public data lists, run in each app's own runtime. |
+| [streamlit-specstream-explorer](https://github.com/specstream/streamlit-specstream-explorer) | A Streamlit app that browses public data lists with no key, searches the live web and reads any page as Markdown. |
+| [gradio-specstream-research-app](https://github.com/specstream/gradio-specstream-research-app) | A Gradio research app for local runs or Hugging Face Spaces, with every button callable as an API endpoint. |
+| [r-tidyverse-specstream-datasets](https://github.com/specstream/r-tidyverse-specstream-datasets) | An R package: SEC filers, bank failures, crowdfunding, business registrations, clinical trials and federal contracts as tibbles, plus live search and extraction. |
+| [kotlin-specstream-search](https://github.com/specstream/kotlin-specstream-search) | One Kotlin file for the JVM and Android: live search, Markdown extraction and the Google Custom Search, Bing v7, Tavily and Exa routes on one key. |
+| [specstream-cli-raycast-scripts](https://github.com/specstream/specstream-cli-raycast-scripts) | A zero dependency CLI and five Raycast Script Commands: search, read a page, copy a clipboard URL as Markdown, and find data lists. |
+| [sec-public-companies-banks-crowdfunding-python](https://github.com/specstream/sec-public-companies-banks-crowdfunding-python) | 6,761 SEC annual reporters, 4,119 US bank failures since 1934, 9,225 Reg CF crowdfunding raises and 248,153 new business registrations, as standard library Python recipes. |
 
 ## Live datasets
 
