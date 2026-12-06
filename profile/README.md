@@ -195,7 +195,14 @@ Each page is a dataset we keep current, with a source URL on every row. The same
 | [Finland PRH corporate register](https://specstream.ai/data/fi-company) | 464,761 active Finnish companies | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/finland-prh-companies-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/finland-prh-companies-2026) · [Python](https://github.com/specstream/finland-prh-companies-2026-python) |
 | [Australia ABN companies register](https://specstream.ai/data/au-company) | 4,769,677 active Australian entities | [Hugging Face](https://huggingface.co/datasets/SpecStreamAI/australia-abn-companies-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/australia-abn-companies-2026) · [Python](https://github.com/specstream/australia-abn-companies-2026-python) |
 
-Row counts read on December 6, 2026 (118M+ live public register and dataset pages). All datasets: [specstream.ai/data](https://specstream.ai/data) · [Hugging Face](https://huggingface.co/SpecStreamAI) · [Kaggle](https://www.kaggle.com/specstream)
+| [Web Domain Authority Link Graph 2026](https://specstream.ai/data/web-domain-authority) | 202,279,453 | [HF](https://huggingface.co/datasets/SpecStreamAI/web-domain-authority-link-graph-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/web-domain-authority-link-graph-2026) · [GitHub](https://github.com/specstream/web-domain-authority-link-graph-2026-python) |
+| [OpenAlex Scientific Works 2026](https://specstream.ai/data/research-work) | 80,130,137 | [HF](https://huggingface.co/datasets/SpecStreamAI/openalex-scientific-works-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/openalex-scientific-works-2026) · [GitHub](https://github.com/specstream/openalex-scientific-works-2026-python) |
+| [USPTO Granted Corporate Patents 2026](https://specstream.ai/data/patent) | 7,911,763 | [HF](https://huggingface.co/datasets/SpecStreamAI/uspto-granted-patents-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/uspto-granted-patents-2026) · [GitHub](https://github.com/specstream/uspto-granted-patents-2026-python) |
+| [Colombia RUES Companies 2026](https://specstream.ai/data/co-company) | 1,783,479 | [HF](https://huggingface.co/datasets/SpecStreamAI/colombia-rues-companies-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/colombia-rues-companies-2026) · [GitHub](https://github.com/specstream/colombia-rues-companies-2026-python) |
+| [Singapore ACRA Companies 2026](https://specstream.ai/data/sg-company) | 482,813 | [HF](https://huggingface.co/datasets/SpecStreamAI/singapore-acra-companies-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/singapore-acra-companies-2026) · [GitHub](https://github.com/specstream/singapore-acra-companies-2026-python) |
+| [Estonia e-Business Register 2026](https://specstream.ai/data/ee-company) | 348,329 | [HF](https://huggingface.co/datasets/SpecStreamAI/estonia-business-register-2026) · [Kaggle](https://www.kaggle.com/datasets/specstream/estonia-business-register-2026) · [GitHub](https://github.com/specstream/estonia-business-register-2026-python) |
+
+Row counts read on December 6, 2026 (423.4M+ live public register and dataset pages). All datasets: [specstream.ai/data](https://specstream.ai/data) · [Hugging Face](https://huggingface.co/SpecStreamAI) · [Kaggle](https://www.kaggle.com/specstream)
 
 ## December 2026 Empirical Research
 
@@ -213,6 +220,10 @@ Original data reports compiled from live public registers, trust centers, and be
 * [Germany Handelsregister Corporate Landscape Report 2026](https://specstream.ai/blog/germany-handelsregister-corporate-landscape-2026): 2,234,670 active German Handelsregister entities by Bundesland, legal form (GmbH, e.V., GmbH & Co. KG, UG, AG), and Amtsgericht court.
 * [USPTO Corporate Trademarks Analysis 2026](https://specstream.ai/blog/uspto-corporate-trademarks-2026-analysis): 8,940,446 live USPTO corporate trademark case files by status, entity type, and Nice goods/services class.
 * [Global Food Products and Open Food Facts Barcodes 2026](https://specstream.ai/blog/global-food-products-openfoodfacts-barcodes-2026): 4,577,858 Open Food Facts EAN/UPC products by country, Nutri-Score grade, NOVA group, and labels.
+* [Global Web Link Graph Distribution Report 2026](https://specstream.ai/blog/web-link-graph-202m-domain-authority-distribution-2026): 202,279,453 live web domains analyzed by authority tier, TLD, referring domains, and top authority leaders.
+* [Global Scientific Publishing 80M OpenAlex Works 2026](https://specstream.ai/blog/global-scientific-publishing-80m-openalex-works-2026): 80,130,137 OpenAlex CC0 scholarly works analyzed by open access status, work type, research field, language, and citations.
+* [USPTO Granted Corporate Patents 2026](https://specstream.ai/blog/uspto-granted-patents-corporate-assignees-2026): 7,911,763 granted US corporate patents analyzed by patent type, US vs foreign corporate assignees, top assignees, and claims count.
+* [Nordic, Baltic, and Singapore Open Corporate Registers 2026](https://specstream.ai/blog/nordic-baltic-singapore-open-corporate-registers-2026): 1,999,231 live corporate entities compared across Norway Brreg (703K), Singapore ACRA (483K), Finland PRH (465K), and Estonia RIK (348K).
 
 ## Connect
 
