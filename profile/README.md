@@ -48,6 +48,14 @@ Every drop-in route runs the fast tier: $1 per 1,000 searches at a 937 ms median
 | [specstream-clay-templates](https://github.com/Specstreamai/specstream-clay-templates) | Copy-paste Clay HTTP API column templates: live web search at $1 per 1,000 searches and page extraction at $0.80 per 1,000 pages. | [Search API](https://specstream.ai/search-api) · [Extract API](https://specstream.ai/extract-api) |
 | [wiki-binary-int8-bench](https://github.com/Specstreamai/wiki-binary-int8-bench) | 47 million Wikipedia vectors searched in 6 GB of RAM: binary Hamming on AVX-512 VPOPCNTDQ, then an int8 rescore from NVMe. Standalone C and Python. | [Paper](https://specstream.ai/blog/millisecond-semantic-retrieval-47m-wikipedia-6gb-ram) |
 
+## Instant Data Store (2.18B+ Verified Ready CSV Datasets)
+
+SpecStream's live [Instant Data Store](https://specstream.ai/data) serves **2.18B+ structured CSV and Excel datasets** across **1,364 hubs** and 66 languages ($15 to $99 one time, no account required), queryable by humans, over MCP (`https://api.specstream.ai/mcp`), via NLWeb (`https://specstream.ai/ask`), and through the keyless lookup API (`https://specstream.ai/v1/tools/pure-gold`):
+
+- [Ecommerce and Retail Stores](https://specstream.ai/data/ecom-retail-v3-lists) · [Enterprise DNS AI and SaaS Tech Stack](https://specstream.ai/data/dns-stack-v3-lists) · [Live ATS Hiring and Engineering Tech Stack](https://specstream.ai/data/ats-hiring-v3-lists)
+- [SaaS Trust Centers and Subprocessor Compliance](https://specstream.ai/data/trust-comp-v3-lists) · [SEC Form D Funded Startups](https://specstream.ai/data/sec-formd-v3-lists) · [PE Aging Owner Rollup SMBs](https://specstream.ai/data/pe-smb-v3-lists)
+- [App Marketplace Publishers](https://specstream.ai/data/app-pub-v3-lists) · [High Authority Web Domains](https://specstream.ai/data/dns-pub-v3-lists) · [Full Open B2B Datasets Directory](https://github.com/Specstreamai/open-b2b-datasets-directory)
+
 ## Starters and data kits
 
 122+ public repos: [github.com/specstream](https://github.com/orgs/specstream/repositories).
